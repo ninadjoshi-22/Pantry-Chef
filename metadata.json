@@ -1,0 +1,5 @@
+{
+  "name": "Pantry Chef",
+  "description": "Reduce food waste by getting recipe suggestions for the ingredients you already have. Add items to your virtual pantry, and let AI generate creative recipes to use them up before they expire.",
+  "requestFramePermissions": []
+}
